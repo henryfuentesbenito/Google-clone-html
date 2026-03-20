@@ -1,0 +1,254 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+
+    body {
+        font-family: Arial, sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    header {
+        padding: 15px 25px;
+    }
+
+
+    .nav-Container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+
+
+    .nav-left a {
+        margin-right: 20px;
+        text-decoration: none;
+        color: black;
+        font-size: 16px;
+    }
+
+    .nav-left a:hover {
+        text-decoration: underline;
+    }
+
+    .nav-right {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .nav-right a {
+        text-decoration: none;
+        color: black;
+        font-size: 16px;
+    }
+
+    .nav-right a:hover {
+        text-decoration: underline;
+    }
+
+    .icon {
+        display: grid;
+        grid-template-columns: repeat(3, 5px);
+        gap: 5px;
+        cursor: pointer;
+        padding: 13px;
+        border-radius: 50%;
+    }
+
+    .icon:hover {
+        background-color: #f1f3f4;
+    }
+
+    .avatar:hover {
+        background-color: #f1f3f4;
+    }
+
+    .icon div {
+        width: 5px;
+        height: 5px;
+        background-color: black;
+        border-radius: 50%;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex: 1;
+    }
+
+    ul {
+        list-style: none;
+        display: flex;
+
+        justify-content: center;
+        margin-top: 40px;
+        font-size: 100px;
+        letter-spacing: -4px;
+        margin-bottom: 28px;
+        flex-wrap: nowrap;
+    }
+
+    li:first-child {
+        color: #4285f4;
+    }
+
+    li:nth-child(2) {
+        color: #ea4335;
+    }
+
+    li:nth-child(3) {
+        color: #fbbc05;
+    }
+
+    li:nth-child(4) {
+        color: #4285f4;
+    }
+
+    li:nth-child(5) {
+        color: #34a853;
+    }
+
+    li:last-child {
+        color: #ea4335;
+    }
+
+    
+    .search-container {
+        width: 90%;
+        max-width: 720px;
+        min-height: 58px;
+        display: flex;
+        align-items: center;
+        border: 1px solid #dfe1e5;
+        border-radius: 30px;
+        padding: 0 15px;
+        gap: 10px;
+    }
+
+    .left {
+        font-size: 18px;
+        color: black;
+        cursor: pointer;
+    }
+
+    .center {
+        flex: 1;
+    }
+
+    .center input {
+        width: 100%;
+        border: none;
+        outline: none;
+        font-size: 16px;
+    }
+
+    .right {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 18px;
+
+    }
+
+
+    .search-container:hover {
+        box-shadow: 0 1px 6px rgba(32, 33, 36, 0.2);
+    }
+
+    .ai-button {
+        background-color: #f1f3f4;
+        color: #202124;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 14px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .ai-button:hover {
+        background-color: #e8eaed;
+    }
+
+    .avatar {
+        border-radius: 50%;
+        cursor: pointer;
+    }
+
+    .buttons-container {
+        display: flex;
+        margin-top: 30px;
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .button {
+        border: solid transparent;
+        border-radius: 10px;
+        padding: 10px 16px;
+        font-size: 14px;
+        cursor: pointer;
+        color: #343538;
+
+    }
+
+    .button:hover {
+        border: 1px solid #b0b5c1;
+    }
+
+    .languages {
+        display: flex;
+        gap: 5px;
+        margin-top: 50px;
+        font-size: 13px;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .languages a {
+        text-decoration: none;
+        color: #1a0dab;
+    }
+
+    .languages a:hover {
+        text-decoration: underline;
+    }
+
+    footer {
+        background-color: #f2f2f2;
+        padding: 15px 30px;
+
+    }
+
+    .footer-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .footer-left,
+    .footer-right {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    footer a {
+        text-decoration: none;
+        color: #303335;
+        font-size: 14px;
+    }
+
+    footer a:hover {
+        text-decoration: underline;
+    }
